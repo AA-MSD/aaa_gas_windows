@@ -1,13 +1,13 @@
 "id","Gas_Type","Price","Scrape_Date"
-"Nevada","Regular","$4.1954",2026-12-31
-"Nevada","Mid","$4.5021",2026-12-31
-"Nevada","Premium","$4.8213",2026-12-31
-"Nevada","Diesel","$5.6165",2026-12-31
-"Reno","Regular","$4.3500",2026-12-31
-"Reno","Mid","$4.5683",2026-12-31
-"Reno","Premium","$4.8000",2026-12-31
-"Reno","Diesel","$5.5617",2026-12-31
-"Las Vegas","Regular","$4.2968",2026-12-31
-"Las Vegas","Mid","$4.6504",2026-12-31
-"Las Vegas","Premium","$4.9726",2026-12-31
-"Las Vegas","Diesel","$5.7851",2026-12-31
+"Nevada","Regular","$4.1907",2026-12-31
+"Nevada","Mid","$4.4964",2026-12-31
+"Nevada","Premium","$4.8047",2026-12-31
+"Nevada","Diesel","$5.5919",2026-12-31
+"Reno","Regular","$4.3393",2026-12-31
+"Reno","Mid","$4.5386",2026-12-31
+"Reno","Premium","$4.7767",2026-12-31
+"Reno","Diesel","$5.5109",2026-12-31
+"Las Vegas","Regular","$4.2879",2026-12-31
+"Las Vegas","Mid","$4.6410",2026-12-31
+"Las Vegas","Premium","$4.9665",2026-12-31
+"Las Vegas","Diesel","$5.7679",2026-12-31
